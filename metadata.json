@@ -1,0 +1,6 @@
+{
+  "name": "Heiness Company",
+  "description": "Loja oficial de jogos, acesso antecipado a betas e portal mobile-first PWA da Heiness Company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
